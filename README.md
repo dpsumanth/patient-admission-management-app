@@ -156,3 +156,6 @@ Open `http://localhost:5173` in your browser. In development, Vite proxies `/api
 
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/4ff3b03e-0c75-4a20-8eec-403d7e04e236" />
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/86e50a0d-4cb6-4ed5-83be-b66b9f82727c" />
+<img width="231" height="509" alt="image" src="https://github.com/user-attachments/assets/507e9aa3-a682-4864-829f-797b762acfe7" />
+<img width="245" height="539" alt="image" src="https://github.com/user-attachments/assets/e60a3ea2-a09a-4bff-b662-252bccf6f8cc" />
+
