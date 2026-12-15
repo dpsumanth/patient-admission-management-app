@@ -43,6 +43,7 @@ A full-stack hospital **Patient Admission Management** web application built wit
 ```text
 .
 ├── backend/
+│   ├── Dockerfile
 │   ├── pom.xml
 │   ├── .env.example
 │   └── src/
@@ -139,16 +140,14 @@ Open `http://localhost:5173` in your browser. In development, Vite proxies `/api
 
 ---
 
-## Deployment Guide (Without Docker)
+## Deployment Guide
 
-1. **MySQL Database:** Create a managed MySQL database (e.g., Railway, Aiven, or Clever Cloud) and copy the JDBC URL, username, and password.
-2. **Backend (Render / Railway / Koyeb):**
-   - Deploy `backend/` as a Java / Maven service:
-     - **Build Command:** `mvn clean package -DskipTests`
-     - **Start Command:** `java -jar target/patient-admission-backend-1.0.0.jar`
-   - Set environment variables: `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, and `ALLOWED_ORIGINS` (your deployed frontend URL).
+1. **MySQL Database:** Create a managed MySQL database (e.g., Aiven, Railway, or Clever Cloud) and copy the JDBC URL, username, and password.
+2. **Backend (Render / Railway / Koyeb using Docker):**
+   - Deploy `backend/` using the provided `backend/Dockerfile`.
+   - Set environment variables: `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, and `ALLOWED_ORIGINS` (your deployed Vercel frontend URL).
 3. **Frontend (Vercel / Netlify):**
-   - Deploy `frontend/` with build command `npm run build` and output directory `dist`.
+   - Deploy `frontend/` with root directory `frontend`, build command `npm run build`, and output directory `dist`.
    - Set environment variable `VITE_API_BASE_URL` to your deployed backend URL.
 
 ---
