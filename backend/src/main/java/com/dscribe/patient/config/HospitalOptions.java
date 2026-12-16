@@ -42,7 +42,8 @@ public final class HospitalOptions {
             "Dr. Nair",
             "Dr. Mehta",
             "Dr. Iyer",
-            "Dr. Gupta"
+            "Dr. Gupta",
+            "Dr. Suresh"
     );
 
     private HospitalOptions() {
