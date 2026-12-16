@@ -20,7 +20,8 @@ public final class HospitalOptions {
             "Pediatric Ward",
             "Maternity Ward",
             "Surgical Ward",
-            "Private Ward"
+            "Private Ward",
+            "Super Ward"
     );
 
     public static final List<String> DEPARTMENTS = List.of(

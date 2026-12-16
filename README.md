@@ -6,8 +6,8 @@ A full-stack hospital **Patient Admission Management** web application built wit
 
 ## Live Application
 
-- **Live Frontend URL:** `https://patient-admission-management-app-silk.vercel.app`
-- **Live Backend API URL:** `https://patient-admission-management-app-qoyu.onrender.com/api/health`
+- **Live Frontend URL:** https://patient-admission-management-app-silk.vercel.app
+- **Live Backend API URL:** https://patient-admission-management-app-qoyu.onrender.com/api/health
 
 ---
 
